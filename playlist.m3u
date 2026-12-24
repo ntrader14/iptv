@@ -1,0 +1,101 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/ntrader14/iptv/main/epg.xml.gz"
+#EXTINF:-1 tvg-id="0.pervy" tvg-name="Первый канал" tvg-logo="" tvg-chno="1" group-title="Россия",Первый канал
+https://edge03.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="0.pervy" tvg-name="Первый канал (резерв)" tvg-logo="" tvg-chno="2" group-title="Россия",Первый канал (резерв)
+https://edge01.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="0.rossia1" tvg-name="Россия 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-chno="3" group-title="Россия",Россия 1
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="0.kultura" tvg-name="Россия Культура" tvg-logo="https://i.imgur.com/S12gaLc.png" tvg-chno="4" group-title="Россия",Россия Культура
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="0.rossia-24" tvg-name="Россия 24" tvg-logo="" tvg-chno="5" group-title="Россия",Россия 24
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
+#EXTINF:-1 tvg-id="0.ntv" tvg-name="НТВ" tvg-logo="" tvg-chno="6" group-title="Россия",НТВ
+https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+#EXTINF:-1 tvg-id="0.tvcentr" tvg-name="ТВ Центр" tvg-logo="" tvg-chno="7" group-title="Россия",ТВ Центр
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="0.zvezda" tvg-name="Звезда" tvg-logo="https://i.imgur.com/c0L0ncA.png" tvg-chno="8" group-title="Россия",Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-id="0.rbk" tvg-name="РБК" tvg-logo="" tvg-chno="9" group-title="Россия",РБК
+https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1 tvg-id="0.moskva-24" tvg-name="Москва 24" tvg-logo="https://i.imgur.com/gXbUMVy.png" tvg-chno="10" group-title="Россия",Москва 24
+https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
+#EXTINF:-1 tvg-id="0.doverie" tvg-name="Москва Доверие" tvg-logo="" tvg-chno="11" group-title="Россия",Москва Доверие
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1 tvg-id="0.sankt-peterburg" tvg-name="Санкт-Петербург" tvg-logo="" tvg-chno="12" group-title="Россия",Санкт-Петербург
+https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
+#EXTINF:-1 tvg-id="0.360-news" tvg-name="360 Новости" tvg-logo="https://i.imgur.com/YXDeX8q.png" tvg-chno="13" group-title="Россия",360 Новости
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="0.super" tvg-name="Суббота!" tvg-logo="" tvg-chno="14" group-title="Россия",Суббота!
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+#EXTINF:-1 tvg-id="0.2na2" tvg-name="2x2" tvg-logo="" tvg-chno="15" group-title="Россия",2x2
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
+#EXTINF:-1 tvg-id="0.yu" tvg-name="Ю" tvg-logo="" tvg-chno="16" group-title="Россия",Ю
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+#EXTINF:-1 tvg-id="0.sojuzny" tvg-name="Союзный" tvg-logo="" tvg-chno="17" group-title="Россия",Союзный
+https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+#EXTINF:-1 tvg-id="0.soyuz" tvg-name="Союз" tvg-logo="" tvg-chno="18" group-title="Россия",Союз
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="0.radost-moya" tvg-name="Радость моя" tvg-logo="" tvg-chno="19" group-title="Россия",Радость моя
+https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="0.dozhd" tvg-name="Дождь" tvg-logo="" tvg-chno="20" group-title="Русскоязычные из-за рубежа",Дождь
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:-1 tvg-id="DW.de@Russian" tvg-name="DW на русском" tvg-logo="" tvg-chno="21" group-title="Русскоязычные из-за рубежа",DW на русском
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 tvg-id="EuronewsRussian.fr" tvg-name="Euronews по-русски" tvg-logo="" tvg-chno="22" group-title="Русскоязычные из-за рубежа",Euronews по-русски
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1 tvg-id="1.RTVi.ch" tvg-name="RTVI" tvg-logo="" tvg-chno="23" group-title="Русскоязычные из-за рубежа",RTVI
+https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Shef.ru" tvg-name="НТВ Шеф" tvg-logo="" tvg-chno="24" group-title="Фильмы и сериалы",НТВ Шеф
+https://cdn-dvr.ntv.ru/Shef/index.m3u8
+#EXTINF:-1 tvg-id="Pes.ru" tvg-name="НТВ Пёс" tvg-logo="" tvg-chno="25" group-title="Фильмы и сериалы",НТВ Пёс
+https://cdn-dvr.ntv.ru/Pes/index.m3u8
+#EXTINF:-1 tvg-id="Nevskiy.ru" tvg-name="НТВ Невский" tvg-logo="" tvg-chno="26" group-title="Фильмы и сериалы",НТВ Невский
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:-1 tvg-id="Perviyotdel.ru" tvg-name="НТВ Первый отдел" tvg-logo="" tvg-chno="27" group-title="Фильмы и сериалы",НТВ Первый отдел
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
+#EXTINF:-1 tvg-id="Skorayapomoshch.ru" tvg-name="НТВ Скорая помощь" tvg-logo="" tvg-chno="28" group-title="Фильмы и сериалы",НТВ Скорая помощь
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
+#EXTINF:-1 tvg-id="Balabol.ru" tvg-name="НТВ Балабол" tvg-logo="" tvg-chno="29" group-title="Фильмы и сериалы",НТВ Балабол
+https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+#EXTINF:-1 tvg-id="5minuttishiny.ru" tvg-name="НТВ 5 минут тишины" tvg-logo="" tvg-chno="30" group-title="Фильмы и сериалы",НТВ 5 минут тишины
+https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
+#EXTINF:-1 tvg-id="NTVVitrina.ru" tvg-name="НТВ Витрина" tvg-logo="" tvg-chno="31" group-title="Фильмы и сериалы",НТВ Витрина
+https://cdn.ntv.ru/vitrina/index.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru" tvg-name="Смотрим Сериал" tvg-logo="" tvg-chno="32" group-title="Фильмы и сериалы",Смотрим Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-name="Смотрим Любовь" tvg-logo="" tvg-chno="33" group-title="Фильмы и сериалы",Смотрим Любовь
+https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru" tvg-name="Смотрим Мужское" tvg-logo="" tvg-chno="34" group-title="Фильмы и сериалы",Смотрим Мужское
+https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-name="Смотрим Классика" tvg-logo="" tvg-chno="35" group-title="Фильмы и сериалы",Смотрим Классика
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Prazdnik.ru" tvg-name="Смотрим Праздник" tvg-logo="" tvg-chno="36" group-title="Фильмы и сериалы",Смотрим Праздник
+https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru" tvg-name="Смотрим Детское" tvg-logo="" tvg-chno="37" group-title="Детские и музыка",Смотрим Детское
+https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="0.solnce" tvg-name="Солнце" tvg-logo="" tvg-chno="38" group-title="Детские и музыка",Солнце
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 tvg-id="0.ru-tv" tvg-name="RU.TV" tvg-logo="" tvg-chno="39" group-title="Детские и музыка",RU.TV
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 tvg-id="0.klukva" tvg-name="Клюква ТВ" tvg-logo="" tvg-chno="40" group-title="Детские и музыка",Клюква ТВ
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+#EXTINF:-1 tvg-id="Enisey.ru" tvg-name="Енисей" tvg-logo="" tvg-chno="41" group-title="Регионы",Енисей
+https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="0.saxa" tvg-name="НВК Саха" tvg-logo="" tvg-chno="42" group-title="Регионы",НВК Саха
+https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+#EXTINF:-1 tvg-id="0.yakutia24" tvg-name="Якутия 24" tvg-logo="https://i.imgur.com/2BAQklm.png" tvg-chno="43" group-title="Регионы",Якутия 24
+https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="0.astraxan24" tvg-name="Астрахань 24" tvg-logo="https://i.imgur.com/9WcnjQN.png" tvg-chno="44" group-title="Регионы",Астрахань 24
+https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 tvg-id="0.nn-24" tvg-name="Нижний Новгород 24" tvg-logo="https://i.imgur.com/ZWgPVIC.png" tvg-chno="45" group-title="Регионы",Нижний Новгород 24
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+#EXTINF:-1 tvg-id="0.8kanal-novosibirsk" tvg-name="8 канал Новосибирск" tvg-logo="" tvg-chno="46" group-title="Регионы",8 канал Новосибирск
+https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="0.nika-tv" tvg-name="Ника ТВ" tvg-logo="" tvg-chno="47" group-title="Регионы",Ника ТВ
+https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="0.ntm" tvg-name="НТМ Мордовия" tvg-logo="" tvg-chno="48" group-title="Регионы",НТМ Мордовия
+https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="0.tnv" tvg-name="ТНВ Татарстан" tvg-logo="" tvg-chno="49" group-title="Регионы",ТНВ Татарстан
+https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
+#EXTINF:-1 tvg-id="0.ministerstvo-idey" tvg-name="Министерство идей" tvg-logo="https://minidey.ru/media/images/logo_minidey_tv.png" tvg-chno="50" group-title="Регионы",Министерство идей
+https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
