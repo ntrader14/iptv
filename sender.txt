@@ -1,0 +1,52 @@
+# Gruppe | Anzeigename | Kennung in der Quelle | erlaubte Server | weitere Namen fürs EPG (freiwillig)
+# Zeile löschen oder mit # beginnen = Sender weg.
+Россия | Первый канал | https://edge03.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd https://edge01.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd https://edge02.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd https://edge04.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd | 1internet.tv | Первый канал HD | Первый
+Россия | Первый канал (резерв) | https://edge01.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd https://edge02.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd https://edge04.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd https://edge03.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd | 1internet.tv | Первый канал | Первый канал HD
+Россия | Россия 1 | Russia1.ru | live.smotrim.ru
+Россия | Россия Культура | RussiaK.ru | live.smotrim.ru
+Россия | Россия 24 | Russia24.ru | live.smotrim.ru
+Россия | НТВ | NTV.ru | cdn-dvr.ntv.ru
+Россия | ТВ Центр | TVCentr.ru | tvc-hls.cdnvideo.ru
+Россия | Звезда | TelekanalZvezda.ru | tvchannelstream1.tvzvezda.ru
+Россия | РБК | RBKTV.ru | online-video.rbc.ru
+Россия | Москва 24 | Moskva24.ru | stream.smotrim.ru
+Россия | Москва Доверие | MoskvaDoveriye.ru | stream.smotrim.ru
+Россия | Санкт-Петербург | SanktPeterburg.ru | stream.smotrim.ru
+Россия | 360 Новости | 360News.ru | live-vgtrksmotrim.cdnvideo.ru
+Россия | Суббота! | Subbota.ru | bl.rutube.ru
+Россия | 2x2 | 2x2.ru | bl.rutube.ru
+Россия | Ю | U.ru | bl.rutube.ru
+Россия | Союзный | Soyuzny.ru | souzny.mediacdn.ru
+Россия | Союз | Soyuz.ru | hls-tvsoyuz.cdnvideo.ru
+Россия | Радость моя | RadostMoya.ru | radm.mediacdn.ru
+Русскоязычные из-за рубежа | Дождь | TVRain.nl | wl.tvrain.tv
+Русскоязычные из-за рубежа | DW на русском | DW.de@Russian | dwamdstream110.akamaized.net
+Русскоязычные из-за рубежа | Euronews по-русски | EuronewsRussian.fr | cdn-euronews.akamaized.net
+Русскоязычные из-за рубежа | RTVI | RTViUS.us | amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv
+Фильмы и сериалы | НТВ Шеф | Shef.ru | cdn-dvr.ntv.ru
+Фильмы и сериалы | НТВ Пёс | Pes.ru | cdn-dvr.ntv.ru
+Фильмы и сериалы | НТВ Невский | Nevskiy.ru | cdn-dvr.ntv.ru
+Фильмы и сериалы | НТВ Первый отдел | Perviyotdel.ru | cdn-dvr.ntv.ru
+Фильмы и сериалы | НТВ Скорая помощь | Skorayapomoshch.ru | cdn-dvr.ntv.ru
+Фильмы и сериалы | НТВ Балабол | Balabol.ru | cdn-dvr.ntv.ru
+Фильмы и сериалы | НТВ 5 минут тишины | 5minuttishiny.ru | cdn-dvr.ntv.ru
+Фильмы и сериалы | НТВ Витрина | NTVVitrina.ru | cdn.ntv.ru
+Фильмы и сериалы | Смотрим Сериал | Smotrim100Serial.ru | stream.smotrim.ru
+Фильмы и сериалы | Смотрим Любовь | Smotrim100Lyubov.ru | stream.smotrim.ru
+Фильмы и сериалы | Смотрим Мужское | Smotrim100Muzhskoe.ru | stream.smotrim.ru
+Фильмы и сериалы | Смотрим Классика | Smotrim100Klassika.ru | stream.smotrim.ru
+Фильмы и сериалы | Смотрим Праздник | Smotrim100Prazdnik.ru | stream.smotrim.ru
+Детские и музыка | Смотрим Детское | Smotrim100Detskoe.ru | stream.smotrim.ru
+Детские и музыка | Солнце | Solnce.ru | tv.mediacdn.ru
+Детские и музыка | RU.TV | RUTV.ru | bl.rutube.ru
+Детские и музыка | Клюква ТВ | KlukvaTV.ru | klukva.mediacdn.ru
+Регионы | Енисей | Enisey.ru | hls-eniseytv.cdnvideo.ru
+Регионы | НВК Саха | NVKSakha.ru | live-saha.cdnvideo.ru
+Регионы | Якутия 24 | Yakutiya24.ru | live-saha.cdnvideo.ru
+Регионы | Астрахань 24 | Astrakhan24.ru | streaming.astrakhan.ru
+Регионы | Нижний Новгород 24 | NizhniyNovgorod24.ru | live-vestinn.cdnvideo.ru
+Регионы | 8 канал Новосибирск | Channel8Novosibirsk.ru | live-8knsk.cdnvideo.ru
+Регионы | Ника ТВ | NikaTV.ru | live-nikatv.cdnvideo.ru
+Регионы | НТМ Мордовия | NTM.ru | live-ntm13.cdnvideo.ru
+Регионы | ТНВ Татарстан | TNVTatarstan.ru | user91229.clients-cdnnow.ru
+Регионы | Министерство идей | tv.minidey.ru | live-minidey.cdnvideo.ru
