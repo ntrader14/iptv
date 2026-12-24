@@ -1,5 +1,6 @@
-Aktualisiert: 2026-12-24 13:46 UTC
-Sender: 50
+Aktualisiert: 2026-12-24 14:04 UTC
+Sender: 58
+Kein EPG gefunden: Вести ФМ
 Kein EPG gefunden: DW на русском
 Kein EPG gefunden: Euronews по-русски
 Kein EPG gefunden: НТВ Шеф
