@@ -8,15 +8,20 @@
 Россия | НТВ | NTV.ru | cdn-dvr.ntv.ru
 Россия | ТВ Центр | TVCentr.ru | tvc-hls.cdnvideo.ru
 Россия | Звезда | TelekanalZvezda.ru | tvchannelstream1.tvzvezda.ru
+Россия | Мир | Mir.ru | hls.mirtv.cdnvideo.ru | Мир HD
+Россия | Мир 24 | Mir24.ru | hls.mirtv.cdnvideo.ru
 Россия | РБК | RBKTV.ru | online-video.rbc.ru
 Россия | Москва 24 | Moskva24.ru | stream.smotrim.ru
 Россия | Москва Доверие | MoskvaDoveriye.ru | stream.smotrim.ru
 Россия | Санкт-Петербург | SanktPeterburg.ru | stream.smotrim.ru
 Россия | 360 Новости | 360News.ru | live-vgtrksmotrim.cdnvideo.ru
+Россия | Вести ФМ | https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8 | smotrim.ru
+Россия | Соловьёв Live | SolovyovLive.ru | stream.smotrim.ru | Соловьев Live | Соловьёв LIVE
 Россия | Суббота! | Subbota.ru | bl.rutube.ru
 Россия | 2x2 | 2x2.ru | bl.rutube.ru
 Россия | Ю | U.ru | bl.rutube.ru
 Россия | Союзный | Soyuzny.ru | souzny.mediacdn.ru
+Россия | Спас | Spas.ru | tvspas.mediacdn.ru | Спас ТВ
 Россия | Союз | Soyuz.ru | hls-tvsoyuz.cdnvideo.ru
 Россия | Радость моя | RadostMoya.ru | radm.mediacdn.ru
 Русскоязычные из-за рубежа | Дождь | TVRain.nl | wl.tvrain.tv
@@ -36,7 +41,9 @@
 Фильмы и сериалы | Смотрим Мужское | Smotrim100Muzhskoe.ru | stream.smotrim.ru
 Фильмы и сериалы | Смотрим Классика | Smotrim100Klassika.ru | stream.smotrim.ru
 Фильмы и сериалы | Смотрим Праздник | Smotrim100Prazdnik.ru | stream.smotrim.ru
+Фильмы и сериалы | Честный детектив | https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8 | cdnvideo.ru
 Детские и музыка | Смотрим Детское | Smotrim100Detskoe.ru | stream.smotrim.ru
+Детские и музыка | Карусель | Carousel.ru | stream.smotrim.ru
 Детские и музыка | Солнце | Solnce.ru | tv.mediacdn.ru
 Детские и музыка | RU.TV | RUTV.ru | bl.rutube.ru
 Детские и музыка | Клюква ТВ | KlukvaTV.ru | klukva.mediacdn.ru
@@ -45,6 +52,7 @@
 Регионы | Якутия 24 | Yakutiya24.ru | live-saha.cdnvideo.ru
 Регионы | Астрахань 24 | Astrakhan24.ru | streaming.astrakhan.ru
 Регионы | Нижний Новгород 24 | NizhniyNovgorod24.ru | live-vestinn.cdnvideo.ru
+Регионы | Север | Sever.ru | trbcdn.net
 Регионы | 8 канал Новосибирск | Channel8Novosibirsk.ru | live-8knsk.cdnvideo.ru
 Регионы | Ника ТВ | NikaTV.ru | live-nikatv.cdnvideo.ru
 Регионы | НТМ Мордовия | NTM.ru | live-ntm13.cdnvideo.ru
