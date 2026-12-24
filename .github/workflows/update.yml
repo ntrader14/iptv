@@ -1,0 +1,22 @@
+yaml
+name: Playlist aktualisieren
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+      - run: |
+          git config user.name "playlist-bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add playlist.m3u status.txt
+          [ ! -f epg.xml.gz ] || git add epg.xml.gz
+          git diff --cached --quiet || git commit -m "Playlist aktualisiert"
+          git push
