@@ -1,5 +1,5 @@
-Aktualisiert: 2027-01-01 04:17 UTC
-Sender: 58
+Aktualisiert: 2027-01-02 04:06 UTC
+Sender: 57
 Kein EPG gefunden: Вести ФМ
 Kein EPG gefunden: DW на русском
 Kein EPG gefunden: Euronews по-русски
@@ -18,3 +18,4 @@ Kein EPG gefunden: Смотрим Классика
 Kein EPG gefunden: Смотрим Праздник
 Kein EPG gefunden: Смотрим Детское
 Kein EPG gefunden: Енисей
+Ausgelassen (kein Stream): Астрахань 24
